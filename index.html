@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ANIMA — Каменные изделия</title>
+    <meta name="description" content="ANIMA — каменные изделия для вашего дома: столешницы, подоконники, панели, лестницы, камины и ванные. Расчёт стоимости за 24 часа." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#catalog">Перейти к каталогу</a>
+    <header class="topbar">
+      <div class="container">
+        <a class="logo" href="#top" aria-label="ANIMA — на главную">ANIMA</a>
+        <nav class="nav">
+          <a href="#catalog">Каталог</a>
+          <a href="#gallery">Галерея</a>
+          <a href="#services">Услуги</a>
+          <a href="#team">Команда</a>
+          <a href="#promos">Акции</a>
+          <a href="#blog">Блог</a>
+          <a href="#features">Преимущества</a>
+          <a href="#contact">Контакты</a>
+        </nav>
+
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileNav">
+          <span class="nav-toggle-line" aria-hidden="true"></span>
+          <span class="nav-toggle-line" aria-hidden="true"></span>
+          <span class="nav-toggle-line" aria-hidden="true"></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <div class="mobile-nav-backdrop" data-close="true"></div>
+      <div class="mobile-nav-panel" role="dialog" aria-modal="true" aria-label="Меню">
+        <div class="mobile-nav-head">
+          <span class="mobile-nav-brand">ANIMA</span>
+          <button class="mobile-nav-close" type="button" data-close="true" aria-label="Закрыть меню">×</button>
+        </div>
+        <a class="mobile-nav-link" href="#catalog">Каталог</a>
+        <a class="mobile-nav-link" href="#gallery">Галерея</a>
+        <a class="mobile-nav-link" href="#services">Услуги</a>
+        <a class="mobile-nav-link" href="#team">Команда</a>
+        <a class="mobile-nav-link" href="#promos">Акции</a>
+        <a class="mobile-nav-link" href="#blog">Блог</a>
+        <a class="mobile-nav-link" href="#features">Преимущества</a>
+        <a class="mobile-nav-link" href="#contact">Контакты</a>
+        <div class="mobile-nav-actions">
+          <a class="btn btn-primary" href="#contact">Рассчитать стоимость</a>
+        </div>
+      </div>
+    </div>
+
+    <main id="top">
+      <section class="hero" aria-label="Галерея изделий из камня">
+          <div class="slides" id="slides">
+          <div class="slide is-active" style="--bg:url('images/hero-slider-1.jpg')"></div>
+          <div class="slide" style="--bg:url('images/hero-slider-2.jpg')"></div>
+          <div class="slide" style="--bg:url('images/hero-slider-3.jpg')"></div>
+          <div class="slide" style="--bg:url('images/about-1.jpg')"></div>
+          <div class="slide" style="--bg:url('images/about-2.jpg')"></div>
+        </div>
+
+        <div class="overlay container">
+          <p class="kicker">Камень с душой</p>
+          <h1>
+            Каменные изделия
+            <span>для вашего дома</span>
+          </h1>
+          <p class="hero-sub">Индивидуальный проект, точный замер и аккуратный монтаж. Подбираем камень под стиль интерьера и бюджет.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#contact">Рассчитать стоимость</a>
+            <a class="btn" href="#contact">Связаться с нами</a>
+          </div>
+        </div>
+
+        <div class="controls container" aria-label="Управление слайдером">
+          <button class="control prev" id="prev" aria-label="Предыдущий">&#8249;</button>
+          <button class="control next" id="next" aria-label="Следующий">&#8250;</button>
+        </div>
+
+        <div class="dots" id="dots" aria-label="Переход к слайду"></div>
+      </section>
+
+      <!-- Catalog -->
+      <section class="catalog container" id="catalog">
+        <header class="section-head reveal"><h2>Каталог</h2><p>Подборки популярных решений</p></header>
+        <div class="grid cards">
+          <article class="card reveal">
+            <img src="images/project-1.jpg" alt="Проект 1" loading="lazy" />
+            <div class="card-body"><h3>Столешницы</h3><p>Практичность и благородство натурального камня.</p></div>
+          </article>
+          <article class="card reveal">
+            <img src="images/project-2.jpg" alt="Проект 2" loading="lazy" />
+            <div class="card-body"><h3>Подоконники</h3><p>Идеальная геометрия и долговечность.</p></div>
+          </article>
+          <article class="card reveal">
+            <img src="images/project-3.jpg" alt="Проект 3" loading="lazy" />
+            <div class="card-body"><h3>Панели и стены</h3><p>Акцентные плоскости для интерьера.</p></div>
+          </article>
+          <article class="card reveal">
+            <img src="images/project-4.jpg" alt="Проект 4" loading="lazy" />
+            <div class="card-body"><h3>Лестницы</h3><p>Монументальная красота и надёжность.</p></div>
+          </article>
+          <article class="card reveal">
+            <img src="images/project-5.jpg" alt="Проект 5" loading="lazy" />
+            <div class="card-body"><h3>Камины</h3><p>Тёплая атмосфера и эстетика природного камня.</p></div>
+          </article>
+          <article class="card reveal">
+            <img src="images/project-6.jpg" alt="Проект 6" loading="lazy" />
+            <div class="card-body"><h3>Ванные</h3><p>Роскошь и функциональность в каждой детали.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="features container" id="features">
+        <header class="section-head reveal"><h2>Почему ANIMA</h2><p>Качество, которое чувствуется в деталях</p></header>
+        <div class="grid feature-cards">
+          <article class="feature-card reveal">
+            <div class="feature-num">01</div>
+            <h3>Точный замер</h3>
+            <p>Выезжаем на объект и фиксируем геометрию, чтобы результат сел идеально.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-num">02</div>
+            <h3>Подбор камня</h3>
+            <p>Поможем выбрать фактуру и оттенок под ваш интерьер и сценарий использования.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-num">03</div>
+            <h3>Чистый монтаж</h3>
+            <p>Работаем аккуратно и сдаём объект в срок — без лишней пыли и нервов.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-num">04</div>
+            <h3>Гарантия</h3>
+            <p>Используем надёжные материалы и технологии, чтобы изделие служило годами.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="gallery container" id="gallery">
+        <header class="section-head reveal"><h2>Галерея</h2><p>Примеры работ и вдохновение для вашего интерьера</p></header>
+        <div class="gallery-grid">
+          <a class="gallery-item reveal" href="images/project-1.jpg" data-lightbox="gallery" aria-label="Открыть фото: Столешницы">
+            <img src="images/project-1.jpg" alt="Столешницы" loading="lazy" />
+            <span>Столешницы</span>
+          </a>
+          <a class="gallery-item reveal" href="images/project-2.jpg" data-lightbox="gallery" aria-label="Открыть фото: Подоконники">
+            <img src="images/project-2.jpg" alt="Подоконники" loading="lazy" />
+            <span>Подоконники</span>
+          </a>
+          <a class="gallery-item reveal" href="images/project-3.jpg" data-lightbox="gallery" aria-label="Открыть фото: Панели и стены">
+            <img src="images/project-3.jpg" alt="Панели и стены" loading="lazy" />
+            <span>Панели и стены</span>
+          </a>
+          <a class="gallery-item reveal" href="images/project-4.jpg" data-lightbox="gallery" aria-label="Открыть фото: Лестницы">
+            <img src="images/project-4.jpg" alt="Лестницы" loading="lazy" />
+            <span>Лестницы</span>
+          </a>
+          <a class="gallery-item reveal" href="images/project-5.jpg" data-lightbox="gallery" aria-label="Открыть фото: Камины">
+            <img src="images/project-5.jpg" alt="Камины" loading="lazy" />
+            <span>Камины</span>
+          </a>
+          <a class="gallery-item reveal" href="images/project-6.jpg" data-lightbox="gallery" aria-label="Открыть фото: Ванные">
+            <img src="images/project-6.jpg" alt="Ванные" loading="lazy" />
+            <span>Ванные</span>
+          </a>
+          <a class="gallery-item reveal" href="images/service-1.jpg" data-lightbox="gallery" aria-label="Открыть фото: Скидки">
+            <img src="images/service-1.jpg" alt="Скидки" loading="lazy" />
+            <span>Скидки</span>
+          </a>
+          <a class="gallery-item reveal" href="images/service-2.jpg" data-lightbox="gallery" aria-label="Открыть фото: Проект под ключ">
+            <img src="images/service-2.jpg" alt="Проект под ключ" loading="lazy" />
+            <span>Проект под ключ</span>
+          </a>
+          <a class="gallery-item reveal" href="images/service-3.jpg" data-lightbox="gallery" aria-label="Открыть фото: Консультация">
+            <img src="images/service-3.jpg" alt="Консультация" loading="lazy" />
+            <span>Консультация</span>
+          </a>
+          <a class="gallery-item reveal" href="images/service-4.jpg" data-lightbox="gallery" aria-label="Открыть фото: Доставка">
+            <img src="images/service-4.jpg" alt="Доставка" loading="lazy" />
+            <span>Доставка</span>
+          </a>
+          <a class="gallery-item reveal" href="images/team-1.jpg" data-lightbox="gallery" aria-label="Открыть фото: Наша команда">
+            <img src="images/team-1.jpg" alt="Наша команда" loading="lazy" />
+            <span>Наша команда</span>
+          </a>
+          <a class="gallery-item reveal" href="images/team-2.jpg" data-lightbox="gallery" aria-label="Открыть фото: Мастера">
+            <img src="images/team-2.jpg" alt="Мастера" loading="lazy" />
+            <span>Мастера</span>
+          </a>
+          <a class="gallery-item reveal" href="images/team-3.jpg" data-lightbox="gallery" aria-label="Открыть фото: Дизайнеры">
+            <img src="images/team-3.jpg" alt="Дизайнеры" loading="lazy" />
+            <span>Дизайнеры</span>
+          </a>
+          <a class="gallery-item reveal" href="images/team-4.jpg" data-lightbox="gallery" aria-label="Открыть фото: Специалисты">
+            <img src="images/team-4.jpg" alt="Специалисты" loading="lazy" />
+            <span>Специалисты</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Team Section -->
+      <section class="team container" id="team">
+        <header class="section-head reveal"><h2>Наша команда</h2><p>Профессионалы своего дела</p></header>
+        <div class="team-grid">
+          <div class="team-member reveal">
+            <img src="images/team-1.jpg" alt="Александр Иванов" loading="lazy" />
+            <div class="member-info">
+              <h3>Александр Иванов</h3>
+              <p>Основатель и главный дизайнер</p>
+              <p>15 лет опыта в каменной обработке</p>
+            </div>
+          </div>
+          <div class="team-member reveal">
+            <img src="images/team-2.jpg" alt="Мария Петрова" loading="lazy" />
+            <div class="member-info">
+              <h3>Мария Петрова</h3>
+              <p>Ведущий архитектор</p>
+              <p>Специалист по 3D-моделированию</p>
+            </div>
+          </div>
+          <div class="team-member reveal">
+            <img src="images/team-3.jpg" alt="Дмитрий Сидоров" loading="lazy" />
+            <div class="member-info">
+              <h3>Дмитрий Сидоров</h3>
+              <p>Мастер-монтажник</p>
+              <p>10 лет практического опыта</p>
+            </div>
+          </div>
+          <div class="team-member reveal">
+            <img src="images/team-4.jpg" alt="Елена Козлова" loading="lazy" />
+            <div class="member-info">
+              <h3>Елена Козлова</h3>
+              <p>Менеджер проектов</p>
+              <p>Координация всех этапов работ</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Enhanced Services -->
+      <section class="services container" id="services">
+        <header class="section-head reveal"><h2>Наши услуги</h2><p>Комплексные решения для вашего интерьера</p></header>
+        <div class="services-grid">
+          <div class="service-card reveal">
+            <img src="images/service-1.jpg" alt="3D-дизайн" loading="lazy" />
+            <div class="service-content">
+              <h3>3D-дизайн проект</h3>
+              <p>Визуализация будущего интерьера с точностью до миллиметра</p>
+              <ul>
+                <li>Фотореалистичные рендеры</li>
+                <li>Подбор материалов</li>
+                <li>Детальные чертежи</li>
+              </ul>
+              <a class="btn btn-primary" href="#contact">Заказать</a>
+            </div>
+          </div>
+          <div class="service-card reveal">
+            <img src="images/service-2.jpg" alt="Изготовление" loading="lazy" />
+            <div class="service-content">
+              <h3>Изготовление изделий</h3>
+              <p>Профессиональная обработка натурального камня</p>
+              <ul>
+                <li>Точное резание</li>
+                <li>Полировка и шлифовка</li>
+                <li>Контроль качества</li>
+              </ul>
+              <a class="btn btn-primary" href="#contact">Заказать</a>
+            </div>
+          </div>
+          <div class="service-card reveal">
+            <img src="images/service-3.jpg" alt="Доставка" loading="lazy" />
+            <div class="service-content">
+              <h3>Доставка и логистика</h3>
+              <p>Безопасная транспортировка крупногабаритных изделий</p>
+              <ul>
+                <li>Специализированный транспорт</li>
+                <li>Страховка груза</li>
+                <li>Соблюдение сроков</li>
+              </ul>
+              <a class="btn btn-primary" href="#contact">Заказать</a>
+            </div>
+          </div>
+          <div class="service-card reveal">
+            <img src="images/service-4.jpg" alt="Монтаж" loading="lazy" />
+            <div class="service-content">
+              <h3>Профессиональный монтаж</h3>
+              <p>Аккуратная установка с гарантией качества</p>
+              <ul>
+                <li>Опытные монтажники</li>
+                <li>Современное оборудование</li>
+                <li>Гарантия на работы</li>
+              </ul>
+              <a class="btn btn-primary" href="#contact">Заказать</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Promos -->
+      <section class="promos container" id="promos">
+        <div class="promo reveal" style="--img:url('images/service-1.jpg')">
+          <div class="promo-body">
+            <h3>Сезонные скидки</h3>
+            <p>До 20% на популярные позиции.</p>
+            <a class="btn btn-primary" href="#">Подробнее</a>
+          </div>
+        </div>
+        <div class="promo reveal" style="--img:url('images/service-2.jpg')">
+          <div class="promo-body">
+            <h3>Проект под ключ</h3>
+            <p>От замера до монтажа — в одних руках.</p>
+            <a class="btn" href="#">Как это работает</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Blog -->
+      <section class="blog container" id="blog">
+        <header class="section-head reveal"><h2>Блог</h2><p>Советы по выбору и уходу</p></header>
+        <div class="grid posts">
+          <article class="post reveal">
+            <img src="images/testimonial-1.jpg" alt="Уход за камнем" loading="lazy" />
+            <h3>Как ухаживать за мрамором</h3>
+          </article>
+          <article class="post reveal">
+            <img src="images/testimonial-2.jpg" alt="Выбор" loading="lazy" />
+            <h3>Гранит или кварцит — что выбрать?</h3>
+          </article>
+          <article class="post reveal">
+            <img src="images/testimonial-3.jpg" alt="Тренды" loading="lazy" />
+            <h3>Тренды каменных интерьеров 2025</h3>
+          </article>
+        </div>
+      </section>
+
+      <section class="cta-banner">
+        <div class="container cta-banner-inner reveal">
+          <div>
+            <h2>Хотите рассчитать стоимость?</h2>
+            <p>Оставьте контакты — мы уточним детали и подготовим предложение за 24 часа.</p>
+          </div>
+          <div class="cta-banner-actions">
+            <a class="btn btn-primary" href="#contact">Получить расчёт</a>
+            <a class="btn" href="#catalog">Посмотреть каталог</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="contact container" id="contact">
+        <div class="contact-card reveal">
+          <img class="contact-img" src="images/newsletter.jpg" alt="Связаться" loading="lazy" />
+          <form class="contact-form" onsubmit="event.preventDefault(); alert('Спасибо! Мы свяжемся с вами.');">
+            <h2>Свяжитесь с нами</h2>
+            <p>Получите расчёт стоимости за 24 часа.</p>
+            <label>
+              <span>Ваше имя</span>
+              <input type="text" required />
+            </label>
+            <label>
+              <span>Телефон или email</span>
+              <input type="text" required />
+            </label>
+            <button class="btn btn-primary" type="submit">Отправить заявку</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2025 ANIMA. Каменные изделия для вашего дома.</p>
+        <nav class="foot-nav"><a href="#catalog">Каталог</a><a href="#gallery">Галерея</a><a href="#services">Услуги</a><a href="#team">Команда</a><a href="#promos">Акции</a><a href="#blog">Блог</a><a href="#contact">Контакты</a></nav>
+      </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <div class="lightbox-backdrop" data-close="true"></div>
+      <div class="lightbox-panel" role="dialog" aria-modal="true" aria-label="Просмотр изображения">
+        <button class="lightbox-close" id="lightboxClose" type="button" data-close="true" aria-label="Закрыть">×</button>
+        <button class="lightbox-nav lightbox-prev" id="lightboxPrev" type="button" aria-label="Предыдущее">&#8249;</button>
+        <img class="lightbox-img" id="lightboxImg" alt="" />
+        <button class="lightbox-nav lightbox-next" id="lightboxNext" type="button" aria-label="Следующее">&#8250;</button>
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
+
+
